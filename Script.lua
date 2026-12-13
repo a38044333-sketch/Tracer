@@ -1,5 +1,5 @@
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local tracerEvent = ReplicatedStorage:WaitForChild("TracerControlEvent")
+local tracerEvent = ReplicatedStorage:WaitForChild("TracerControlEvent"),5 
 
 tracerEvent.OnServerEvent:Connect(function(player, action)
 	if action == "FPS" then
